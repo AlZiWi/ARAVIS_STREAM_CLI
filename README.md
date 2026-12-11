@@ -48,6 +48,11 @@ cmake --build build-preview
 The resulting executable is `build/aravis_stream_cli` or
 `build-preview/aravis_stream_cli`.
 
+Prebuilt macOS Apple silicon executables are available from the
+[GitHub Releases](https://github.com/AlZiWi/ARAVIS_STREAM_CLI/releases) page.
+The preview build is identified by the `preview` suffix. Install the
+dependencies listed above before running either executable.
+
 ## Usage
 
 List cameras:

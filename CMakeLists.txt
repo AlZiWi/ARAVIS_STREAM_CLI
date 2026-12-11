@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
 
-project(ARAVIS_STREAM_CLI VERSION 0.1.0 LANGUAGES C CXX)
+project(ARAVIS_STREAM_CLI VERSION 1.0.0 LANGUAGES C CXX)
 
 option(ARAVIS_ENABLE_PREVIEW "Build the optional OpenCV preview window" OFF)
 
